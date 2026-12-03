@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("has-reveal");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="项目实践：逻辑演算、图论算法、数据结构与工程脚本的可视化实践。">
+  <meta name="theme-color" content="#ddcbaa">
+  <title>项目实践｜从离散到工程</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-projects">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <div class="ambient-network" aria-hidden="true">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <g class="ambient-lines ambient-lines-a">
+        <path d="M-70 770 C 100 665 230 625 365 700 S 600 875 775 735 S 1050 510 1280 600 S 1515 335 1680 420"></path>
+        <path d="M365 700 C 355 485 320 295 220 120"></path>
+        <path d="M775 735 C 820 545 745 365 650 180"></path>
+        <path d="M1280 600 C 1320 450 1450 280 1575 170"></path>
+        <path d="M220 120 C 480 220 610 330 650 180"></path>
+        <path d="M775 735 C 980 820 1150 800 1280 600"></path>
+        <path d="M650 180 C 930 260 1100 420 1280 600"></path>
+      </g>
+      <g class="ambient-lines ambient-lines-b">
+        <path d="M90 950 C 270 805 445 790 610 925"></path>
+        <path d="M980 85 C 1100 230 1255 270 1400 205"></path>
+        <path d="M40 310 C 225 260 420 350 520 515"></path>
+        <path d="M1130 925 C 1240 780 1420 720 1580 790"></path>
+      </g>
+      <g class="ambient-nodes ambient-nodes-a">
+        <circle cx="365" cy="700" r="3.5"></circle>
+        <circle cx="775" cy="735" r="3.5"></circle>
+        <circle cx="1280" cy="600" r="3.5"></circle>
+        <circle cx="220" cy="120" r="2.5"></circle>
+        <circle cx="650" cy="180" r="2.5"></circle>
+        <circle cx="1575" cy="170" r="2.5"></circle>
+      </g>
+      <g class="ambient-nodes ambient-nodes-b">
+        <circle cx="90" cy="950" r="2.5"></circle>
+        <circle cx="610" cy="925" r="2.5"></circle>
+        <circle cx="980" cy="85" r="2.5"></circle>
+        <circle cx="1400" cy="205" r="2.5"></circle>
+        <circle cx="520" cy="515" r="2"></circle>
+        <circle cx="1580" cy="790" r="2"></circle>
+      </g>
+      <g class="ambient-halos">
+        <circle cx="365" cy="700" r="11"></circle>
+        <circle cx="775" cy="735" r="11"></circle>
+        <circle cx="1280" cy="600" r="11"></circle>
+        <circle cx="650" cy="180" r="9"></circle>
+      </g>
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="从离散到工程首页">
+        <span class="brand-mark" aria-hidden="true">D/E</span>
+        <span class="brand-name">离散 · 工程</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">理论主线</a>
+        <a href="projects.html" aria-current="page">项目实践</a>
+        <a href="contact.html">联系交流</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <section class="page-hero projects-hero reveal" aria-labelledby="page-title">
+      <div class="page-hero-copy">
+        <p class="eyebrow"><span>03</span> ENGINEERING PRACTICE</p>
+        <h1 id="page-title">项目实践</h1>
+        <p class="page-lead">把定义、证明与抽象结构，推进到可以被观察、验证和运行的程序。</p>
+      </div>
+      <div class="pipeline-figure" aria-hidden="true">
+        <div class="pipeline-track">
+          <span>MODEL</span>
+          <i></i>
+          <span>ALGORITHM</span>
+          <i></i>
+          <span>CODE</span>
+          <i></i>
+          <span>VERIFY</span>
+        </div>
+        <div class="pipeline-orbit"><span></span></div>
+        <code>while (structure) { iterate(); refine(); }</code>
+      </div>
+    </section>
+
+    <section class="project-section reveal" aria-labelledby="project-list-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED EXPERIMENTS</p>
+          <h2 id="project-list-title">理论落地实验</h2>
+        </div>
+        <p class="section-note">04 / STUDY UNITS</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-index">P.01</span>
+            <span class="project-type">LOGIC / TRUTH</span>
+          </div>
+          <div class="project-visual truth-visual" aria-hidden="true">
+            <div class="truth-table">
+              <span>0</span><span>0</span><span>1</span>
+              <span>0</span><span>1</span><span>0</span>
+              <span>1</span><span>0</span><span>0</span>
+              <span>1</span><span>1</span><span>1</span>
+            </div>
+            <span class="formula-mark">Σm(2, 3)</span>
+          </div>
+          <div class="project-content">
+            <h3>逻辑演算与主范式演示</h3>
+            <p>展示命题公式的真值表、主析取范式与主合取范式计算过程。</p>
+          </div>
+          <div class="project-tags">
+            <span>真值表</span><span>主析取范式</span><span>主合取范式</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-index">P.02</span>
+            <span class="project-type">GRAPH / SEARCH</span>
+          </div>
+          <div class="project-visual graph-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 130" role="presentation">
+              <path d="M28 83 L86 30 L145 72 L199 26 L253 88 M86 30 L86 108 M145 72 L145 113 M199 26 L199 101 M86 108 L145 113 L199 101 M28 83 L86 108 M145 72 L253 88"></path>
+            </svg>
+            <i class="graph-dot dot-1"></i>
+            <i class="graph-dot dot-2"></i>
+            <i class="graph-dot dot-3"></i>
+            <i class="graph-dot dot-4"></i>
+            <i class="graph-dot dot-5"></i>
+            <i class="graph-dot dot-6"></i>
+            <i class="graph-dot dot-7"></i>
+            <i class="graph-dot dot-8"></i>
+          </div>
+          <div class="project-content">
+            <h3>图论算法可视化</h3>
+            <p>实现最短路径、深度优先搜索、广度优先搜索等基础算法。</p>
+          </div>
+          <div class="project-tags">
+            <span>最短路径</span><span>DFS</span><span>BFS</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-index">P.03</span>
+            <span class="project-type">DATA / STRUCTURE</span>
+          </div>
+          <div class="project-visual data-visual" aria-hidden="true">
+            <div class="linked-list">
+              <span>HEAD</span><i></i><span>N1</span><i></i><span>N2</span><i></i><span>NULL</span>
+            </div>
+            <div class="stack-blocks"><i></i><i></i><i></i><i></i></div>
+            <code>push · pop · enqueue</code>
+          </div>
+          <div class="project-content">
+            <h3>数据结构练习平台</h3>
+            <p>包含链表、栈、队列、树与图的基础操作演示。</p>
+          </div>
+          <div class="project-tags">
+            <span>链表</span><span>栈与队列</span><span>树与图</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-index">P.04</span>
+            <span class="project-type">MATH / SCRIPT</span>
+          </div>
+          <div class="project-visual math-visual" aria-hidden="true">
+            <span class="math-symbol">ƒ(x)</span>
+            <div class="wave-lines">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <code>compute(); validate();</code>
+          </div>
+          <div class="project-content">
+            <h3>数学计算与工程脚本</h3>
+            <p>用程序完成数值计算、逻辑验证与小型工程实验。</p>
+          </div>
+          <div class="project-tags">
+            <span>数值计算</span><span>逻辑验证</span><span>工程实验</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="principle-strip reveal" aria-labelledby="principle-title">
+      <p class="eyebrow">IMPLEMENTATION PRINCIPLE</p>
+      <h2 id="principle-title">让每一步推导最终成为可检验的结构。</h2>
+      <p>从明确输入与规则开始，经由算法组织状态和过程，再用代码固化逻辑，最后以边界测试和复杂度分析完成工程校验。</p>
+    </section>
+
+    <nav class="page-next reveal" aria-label="页面导航">
+      <span>下一站</span>
+      <a href="contact.html">联系交流 <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>从离散到工程</p>
+    <p class="footer-meta">DISCRETE / LOGIC / ALGORITHM / SYSTEM</p>
+  </footer>
+  <script>
+    (() => {
+      const items = [...document.querySelectorAll(".reveal")];
+      if (!("IntersectionObserver" in window)) {
+        document.documentElement.classList.remove("has-reveal");
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        let order = 0;
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const delay = Math.min(order++ * 90, 360);
+          window.setTimeout(() => entry.target.classList.add("is-visible"), delay);
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+      items.forEach((item) => observer.observe(item));
+    })();
+  </script>
+</body>
+</html>

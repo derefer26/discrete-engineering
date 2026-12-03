@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("has-reveal");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="理论主线：从离散数学、数理逻辑与图论出发，理解算法设计与工程实现的完整路径。">
+  <meta name="theme-color" content="#ddcbaa">
+  <title>理论主线｜从离散到工程</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-about">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <div class="ambient-network" aria-hidden="true">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <g class="ambient-lines ambient-lines-a">
+        <path d="M-70 770 C 100 665 230 625 365 700 S 600 875 775 735 S 1050 510 1280 600 S 1515 335 1680 420"></path>
+        <path d="M365 700 C 355 485 320 295 220 120"></path>
+        <path d="M775 735 C 820 545 745 365 650 180"></path>
+        <path d="M1280 600 C 1320 450 1450 280 1575 170"></path>
+        <path d="M220 120 C 480 220 610 330 650 180"></path>
+        <path d="M775 735 C 980 820 1150 800 1280 600"></path>
+        <path d="M650 180 C 930 260 1100 420 1280 600"></path>
+      </g>
+      <g class="ambient-lines ambient-lines-b">
+        <path d="M90 950 C 270 805 445 790 610 925"></path>
+        <path d="M980 85 C 1100 230 1255 270 1400 205"></path>
+        <path d="M40 310 C 225 260 420 350 520 515"></path>
+        <path d="M1130 925 C 1240 780 1420 720 1580 790"></path>
+      </g>
+      <g class="ambient-nodes ambient-nodes-a">
+        <circle cx="365" cy="700" r="3.5"></circle>
+        <circle cx="775" cy="735" r="3.5"></circle>
+        <circle cx="1280" cy="600" r="3.5"></circle>
+        <circle cx="220" cy="120" r="2.5"></circle>
+        <circle cx="650" cy="180" r="2.5"></circle>
+        <circle cx="1575" cy="170" r="2.5"></circle>
+      </g>
+      <g class="ambient-nodes ambient-nodes-b">
+        <circle cx="90" cy="950" r="2.5"></circle>
+        <circle cx="610" cy="925" r="2.5"></circle>
+        <circle cx="980" cy="85" r="2.5"></circle>
+        <circle cx="1400" cy="205" r="2.5"></circle>
+        <circle cx="520" cy="515" r="2"></circle>
+        <circle cx="1580" cy="790" r="2"></circle>
+      </g>
+      <g class="ambient-halos">
+        <circle cx="365" cy="700" r="11"></circle>
+        <circle cx="775" cy="735" r="11"></circle>
+        <circle cx="1280" cy="600" r="11"></circle>
+        <circle cx="650" cy="180" r="9"></circle>
+      </g>
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="从离散到工程首页">
+        <span class="brand-mark" aria-hidden="true">D/E</span>
+        <span class="brand-name">离散 · 工程</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html" aria-current="page">理论主线</a>
+        <a href="projects.html">项目实践</a>
+        <a href="contact.html">联系交流</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <section class="page-hero reveal" aria-labelledby="page-title">
+      <div class="page-hero-copy">
+        <p class="eyebrow"><span>02</span> THEORETICAL THREAD</p>
+        <h1 id="page-title">理论主线</h1>
+        <p class="page-lead">从符号与结构出发，观察数学如何成为计算系统的底层语言。</p>
+        <div class="formula-ghost" aria-hidden="true">∀x∈S → P(x)</div>
+      </div>
+
+      <div class="theory-figure" aria-hidden="true">
+        <div class="logic-gate">
+          <span class="gate-port gate-port-a"></span>
+          <span class="gate-port gate-port-b"></span>
+          <span class="gate-body">∧</span>
+          <span class="gate-port gate-port-out"></span>
+        </div>
+        <div class="binary-tree">
+          <span class="tree-link tree-link-left"></span>
+          <span class="tree-link tree-link-right"></span>
+          <span class="tree-link tree-link-left-low"></span>
+          <span class="tree-link tree-link-right-low"></span>
+          <span class="tree-node tree-root">ROOT</span>
+          <span class="tree-node tree-left">A</span>
+          <span class="tree-node tree-right">B</span>
+          <span class="tree-node tree-leaf-left">0</span>
+          <span class="tree-node tree-leaf-right">1</span>
+        </div>
+        <div class="matrix-fragment">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <span class="theory-axis">AXIOM / 逻辑公理</span>
+      </div>
+    </section>
+
+    <section class="content-card reveal" aria-labelledby="foundation-title">
+      <div class="card-heading">
+        <p class="eyebrow">FOUNDATION</p>
+        <span class="card-coordinate">T / 01</span>
+      </div>
+      <h2 id="foundation-title">离散结构：计算系统的逻辑骨架</h2>
+      <p class="lead-paragraph">
+        离散数学是计算机科学的逻辑骨架。命题逻辑与谓词逻辑提供推理语言，集合与关系描述数据结构，图论建模网络与路径问题，代数结构支撑编码、密码与形式化方法。
+      </p>
+      <div class="concept-tags" aria-label="核心概念">
+        <span>命题逻辑</span>
+        <span>谓词逻辑</span>
+        <span>集合与关系</span>
+        <span>图论</span>
+        <span>代数结构</span>
+        <span>形式化方法</span>
+      </div>
+    </section>
+
+    <section class="pathway-card reveal" aria-labelledby="pathway-title">
+      <div class="card-heading">
+        <p class="eyebrow">FROM THEORY TO ENGINEERING</p>
+        <span class="card-coordinate">T / 02</span>
+      </div>
+      <h2 id="pathway-title">从理论到工程的路径</h2>
+
+      <ol class="path-list">
+        <li>
+          <span class="path-number">01</span>
+          <div>
+            <h3>抽象建模</h3>
+            <p>将问题转化为逻辑、集合、关系或图结构；</p>
+          </div>
+          <span class="path-sign" aria-hidden="true">SET</span>
+        </li>
+        <li>
+          <span class="path-number">02</span>
+          <div>
+            <h3>算法设计</h3>
+            <p>选择合适的数据结构与求解策略；</p>
+          </div>
+          <span class="path-sign" aria-hidden="true">ALG</span>
+        </li>
+        <li>
+          <span class="path-number">03</span>
+          <div>
+            <h3>程序实现</h3>
+            <p>将逻辑结构转化为可执行代码；</p>
+          </div>
+          <span class="path-sign" aria-hidden="true">RUN</span>
+        </li>
+        <li>
+          <span class="path-number">04</span>
+          <div>
+            <h3>工程优化</h3>
+            <p>考虑效率、边界条件与系统结构。</p>
+          </div>
+          <span class="path-sign" aria-hidden="true">OPT</span>
+        </li>
+      </ol>
+    </section>
+
+    <aside class="axiom-card reveal" aria-label="核心结论">
+      <span class="axiom-symbol" aria-hidden="true">∴</span>
+      <p>离散构造逻辑，算法连接理论，工程承载实现。</p>
+      <span class="axiom-code" aria-hidden="true">THESIS / 01</span>
+    </aside>
+
+    <nav class="page-next reveal" aria-label="页面导航">
+      <span>下一站</span>
+      <a href="projects.html">项目实践 <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>从离散到工程</p>
+    <p class="footer-meta">DISCRETE / LOGIC / ALGORITHM / SYSTEM</p>
+  </footer>
+  <script>
+    (() => {
+      const items = [...document.querySelectorAll(".reveal")];
+      if (!("IntersectionObserver" in window)) {
+        document.documentElement.classList.remove("has-reveal");
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        let order = 0;
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const delay = Math.min(order++ * 90, 360);
+          window.setTimeout(() => entry.target.classList.add("is-visible"), delay);
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+      items.forEach((item) => observer.observe(item));
+    })();
+  </script>
+</body>
+</html>

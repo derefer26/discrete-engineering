@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("has-reveal");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="从离散到工程：探索离散数学、数理逻辑、算法思想与工程实现之间的关系。">
+  <meta name="theme-color" content="#ddcbaa">
+  <title>从离散到工程｜Discrete Structures to Engineering Practice</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <div class="ambient-network" aria-hidden="true">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <g class="ambient-lines ambient-lines-a">
+        <path d="M-70 770 C 100 665 230 625 365 700 S 600 875 775 735 S 1050 510 1280 600 S 1515 335 1680 420"></path>
+        <path d="M365 700 C 355 485 320 295 220 120"></path>
+        <path d="M775 735 C 820 545 745 365 650 180"></path>
+        <path d="M1280 600 C 1320 450 1450 280 1575 170"></path>
+        <path d="M220 120 C 480 220 610 330 650 180"></path>
+        <path d="M775 735 C 980 820 1150 800 1280 600"></path>
+        <path d="M650 180 C 930 260 1100 420 1280 600"></path>
+      </g>
+      <g class="ambient-lines ambient-lines-b">
+        <path d="M90 950 C 270 805 445 790 610 925"></path>
+        <path d="M980 85 C 1100 230 1255 270 1400 205"></path>
+        <path d="M40 310 C 225 260 420 350 520 515"></path>
+        <path d="M1130 925 C 1240 780 1420 720 1580 790"></path>
+      </g>
+      <g class="ambient-nodes ambient-nodes-a">
+        <circle cx="365" cy="700" r="3.5"></circle>
+        <circle cx="775" cy="735" r="3.5"></circle>
+        <circle cx="1280" cy="600" r="3.5"></circle>
+        <circle cx="220" cy="120" r="2.5"></circle>
+        <circle cx="650" cy="180" r="2.5"></circle>
+        <circle cx="1575" cy="170" r="2.5"></circle>
+      </g>
+      <g class="ambient-nodes ambient-nodes-b">
+        <circle cx="90" cy="950" r="2.5"></circle>
+        <circle cx="610" cy="925" r="2.5"></circle>
+        <circle cx="980" cy="85" r="2.5"></circle>
+        <circle cx="1400" cy="205" r="2.5"></circle>
+        <circle cx="520" cy="515" r="2"></circle>
+        <circle cx="1580" cy="790" r="2"></circle>
+      </g>
+      <g class="ambient-halos">
+        <circle cx="365" cy="700" r="11"></circle>
+        <circle cx="775" cy="735" r="11"></circle>
+        <circle cx="1280" cy="600" r="11"></circle>
+        <circle cx="650" cy="180" r="9"></circle>
+      </g>
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="从离散到工程首页">
+        <span class="brand-mark" aria-hidden="true">D/E</span>
+        <span class="brand-name">离散 · 工程</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">首页</a>
+        <a href="about.html">理论主线</a>
+        <a href="projects.html">项目实践</a>
+        <a href="contact.html">联系交流</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span>01</span> COMPUTATIONAL STUDIES</p>
+          <h1 id="hero-title">
+            <span>从离散</span>
+            <span class="title-accent">到工程</span>
+          </h1>
+          <p class="hero-en">Discrete Structures to Engineering Practice</p>
+          <p class="hero-motto">
+            <span class="motto-rule" aria-hidden="true"></span>
+            以离散之基，筑工程之途
+          </p>
+          <p class="hero-intro">
+            本网站探索离散数学、数理逻辑、算法思想与工程实现之间的关系。从命题逻辑、集合关系、图论结构，到数据结构、算法设计与程序实现，记录从抽象理论到可运行系统的路径。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="about.html">进入理论主线 <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="projects.html">查看项目实践</a>
+          </div>
+        </div>
+
+        <figure class="structure-figure reveal reveal-delay" aria-labelledby="structure-caption">
+          <div class="structure-grid" aria-hidden="true"></div>
+          <svg class="connection-map" viewBox="0 0 420 470" role="presentation">
+            <path class="graph-line" d="M82 98 L207 62 L339 142 L303 282 L143 343 L62 222 Z"></path>
+            <path class="graph-line graph-line-faint" d="M82 98 L207 202 L339 142 M207 202 L303 282 M62 222 L207 202 M207 202 L143 343"></path>
+            <path class="graph-line graph-line-accent" d="M207 62 L207 202 L303 282"></path>
+          </svg>
+          <div class="map-node map-node-root" aria-hidden="true"><small>ROOT</small><strong>离散</strong></div>
+          <div class="map-node map-node-logic" aria-hidden="true"><small>SYS.01</small><strong>逻辑</strong></div>
+          <div class="map-node map-node-graph" aria-hidden="true"><small>SYS.02</small><strong>图论</strong></div>
+          <div class="map-node map-node-algorithm" aria-hidden="true"><small>SYS.03</small><strong>算法</strong></div>
+          <div class="map-node map-node-code" aria-hidden="true"><small>SYS.04</small><strong>程序</strong></div>
+          <div class="map-node map-node-system" aria-hidden="true"><small>OUTPUT</small><strong>系统</strong></div>
+          <div class="map-coordinate" aria-hidden="true">N 31° / E 121°<br>TRACE: ACTIVE</div>
+          <figcaption id="structure-caption">从抽象结构到可运行系统的概念关系图</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="systems-band reveal" aria-labelledby="systems-title">
+      <div class="section-heading compact-heading">
+        <p class="eyebrow">KNOWLEDGE GRAPH</p>
+        <h2 id="systems-title">一条从抽象到实现的路径</h2>
+      </div>
+      <div class="systems-grid">
+        <a class="system-item" href="about.html">
+          <span class="system-index">A/01</span>
+          <strong>离散结构</strong>
+          <small>SET · RELATION · GRAPH</small>
+        </a>
+        <a class="system-item" href="about.html">
+          <span class="system-index">A/02</span>
+          <strong>数理逻辑</strong>
+          <small>PROPOSITION · PROOF</small>
+        </a>
+        <a class="system-item" href="projects.html">
+          <span class="system-index">A/03</span>
+          <strong>算法设计</strong>
+          <small>SEARCH · PATH · ORDER</small>
+        </a>
+        <a class="system-item" href="projects.html">
+          <span class="system-index">A/04</span>
+          <strong>工程实现</strong>
+          <small>STRUCTURE · VERIFY</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="closing-statement reveal" aria-label="主题说明">
+      <p class="closing-kicker">ABSTRACTION → ALGORITHM → SYSTEM</p>
+      <p>
+        离散构造逻辑，算法连接理论，工程承载实现。
+      </p>
+      <a class="text-link" href="about.html">继续探索理论脉络 <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>从离散到工程</p>
+    <p class="footer-meta">DISCRETE / LOGIC / ALGORITHM / SYSTEM</p>
+  </footer>
+  <script>
+    (() => {
+      const items = [...document.querySelectorAll(".reveal")];
+      if (!("IntersectionObserver" in window)) {
+        document.documentElement.classList.remove("has-reveal");
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        let order = 0;
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const delay = Math.min(order++ * 90, 360);
+          window.setTimeout(() => entry.target.classList.add("is-visible"), delay);
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+      items.forEach((item) => observer.observe(item));
+    })();
+  </script>
+</body>
+</html>
